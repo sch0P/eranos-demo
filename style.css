@@ -1,6 +1,14 @@
 :root {
   --fond: #f7f5f0;
   --texte: #26221c;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #1c1a17;
+    --texte: #ece8e1;
+  }
 }
 
 body {
